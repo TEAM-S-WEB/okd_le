@@ -1,0 +1,150 @@
+.services {
+  background: #f4f1ec;
+  padding: 110px 48px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 60px;
+  color: #1d1a17;
+}
+
+.videoBlock {
+  position: sticky;
+  top: 90px;
+  height: fit-content;
+}
+
+.videoWrapper {
+  position: relative;
+  min-height: 620px;
+  border-radius: 34px;
+  overflow: hidden;
+  box-shadow: 0 34px 80px rgba(45,38,32,0.12);
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.videoOverlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  padding: 34px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0,0,0,0.05),
+      rgba(0,0,0,0.18) 45%,
+      rgba(0,0,0,0.62)
+    );
+}
+
+.videoOverlay span {
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.72);
+}
+
+.videoOverlay p {
+  margin: 10px 0 0;
+  font-size: 54px;
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+  color: white;
+}
+
+.videoPlaceholder span {
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(45,38,32,0.55);
+}
+
+.videoPlaceholder p {
+  margin: 10px 0 0;
+  font-size: 54px;
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+}
+
+.kicker {
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(45,38,32,0.55);
+  margin-bottom: 22px;
+}
+
+.content h2 {
+  margin: 0;
+  font-size: clamp(54px, 7vw, 108px);
+  line-height: 0.9;
+  letter-spacing: -0.075em;
+  font-weight: 500;
+}
+
+.grid {
+  margin-top: 58px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.card {
+  min-height: 245px;
+  padding: 28px;
+  border-radius: 28px;
+  background: rgba(255,255,255,0.52);
+  border: 1px solid rgba(45,38,32,0.08);
+  transition: 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  background: rgba(255,255,255,0.76);
+}
+
+.card span {
+  font-size: 12px;
+  color: #b78a5b;
+}
+
+.card h3 {
+  margin: 36px 0 14px;
+  font-size: 30px;
+  letter-spacing: -0.04em;
+}
+
+.card p {
+  margin: 0;
+  color: rgba(45,38,32,0.68);
+  line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+  .services {
+    grid-template-columns: 1fr;
+    padding: 80px 22px;
+  }
+
+  .videoBlock {
+    position: relative;
+    top: 0;
+  }
+
+  .videoPlaceholder {
+    min-height: 360px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
